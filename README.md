@@ -1,12 +1,8 @@
 # 👋 Hey there, I’m @angryjuniper.
 
----
-
 ## About Me
 
 I’m a lifelong technology enthusiast, and I always find myself in the middle of tinkering with *something*. I care deeply about privacy, security, and the power of efficient, well-designed software. I’m driven by curiosity and the belief that learning never stops.
-
----
 
 ## Projects & Interests
 
