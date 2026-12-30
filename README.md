@@ -17,15 +17,6 @@ I’m a lifelong technology enthusiast, and I always find myself in the middle o
   - I'm using pwn.college to learn more about offensive pentesting.
   - I've been playing a lot of The Farmer Was Replaced to learn more about the logical structure of Python syntax.
 
----
-
-## Contact
-
-The best way to reach me is via my GitHub email (see profile).  
-More ways to connect coming soon as I release new projects.
-
----
-
 <!-- Donations -->
 <a href="https://www.buymeacoffee.com/roniemartinez" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 
