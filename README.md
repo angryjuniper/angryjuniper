@@ -17,12 +17,12 @@ I’m a lifelong technology enthusiast, and I always find myself in the middle o
   - I'm using pwn.college to learn more about offensive pentesting.
   - I've been playing a lot of The Farmer Was Replaced to learn more about the logical structure of Python syntax.
 
-<!-- Donations -->
-<a href="https://www.buymeacoffee.com/roniemartinez" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
-
 ---
 
 *If you’re into privacy, automation, or building things that make tech more accessible and secure—let’s connect! I’m always up for collaborating or learning something new.*
+
+<!-- Donations -->
+<a href="https://www.buymeacoffee.com/roniemartinez" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
 <!---
 angryjuniper/angryjuniper is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
